@@ -1,0 +1,6 @@
+train: ../datasets/train
+val: ../datasets/val
+names:
+  0: class_name_1
+  1: class_name_2
+  # добавьте здесь остальные классы
